@@ -59,7 +59,7 @@ jobs:
 
       - name: Commit formatting (same-repo PRs)
         if: ${{ steps.diff.outputs.changed == 'true' && github.event.pull_request.head.repo.full_name == github.repository }}
-        uses: stefanzweifel/git-auto-commit-action@v6
+        uses: stefanzweifel/git-auto-commit-action@v7
         with:
           commit_message: "Apply Black + isort formatting"
           commit_author: "github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>"
