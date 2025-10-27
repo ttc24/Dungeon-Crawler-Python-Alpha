@@ -5,5 +5,5 @@ black==25.1.0
 isort==5.13.2
 flake8==7.3.0
 pytest==8.4.1
-hypothesis==6.112.0
+hypothesis==6.142.4
 pytest-regressions==2.8.2
